@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "ag",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": {
     "vi": "Aether Gazer",
     "en": "Aether Gazer"
@@ -38,5 +38,6 @@
     "curseforge": 0
   },
   "steamAppIds": [],
-  "epicAppNames": []
+  "epicAppNames": [],
+  "source": "exe/folder data: TwintailTeam/game-manifests (GPL-3.0)"
 }
